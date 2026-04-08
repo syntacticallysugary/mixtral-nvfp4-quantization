@@ -2,7 +2,7 @@
 
 NVFP4 quantization of Mixtral-8x7B-Instruct-v0.1 for NVIDIA Blackwell (GB10), with comprehensive benchmarks against the BF16 baseline.
 
-**Model on HuggingFace:** [Brewhaha/Mixtral-8x7B-Instruct-v0.1-NVFP4](https://huggingface.co/Brewhaha/Mixtral-8x7B-Instruct-v0.1-NVFP4)
+**Model on HuggingFace:** [SyntacticallySugary/Mixtral-8x7B-Instruct-v0.1-NVFP4](https://huggingface.co/SyntacticallySugary/Mixtral-8x7B-Instruct-v0.1-NVFP4)
 
 ## Summary
 
